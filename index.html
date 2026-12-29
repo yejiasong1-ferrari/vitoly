@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitoly</title><link rel="icon" href="./logo.svg"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header><div class="bar"><a href="./" class="brand"><img src="./logo.svg" alt="">Vitoly</a>
+<div class="nav"><button id="help"><i data-lucide="circle-help"></i><span data-i="help"></span></button>
+<label class="lang"><i data-lucide="globe"></i><select id="lang" aria-label="Language"><option value="zh">简体中文</option><option value="id">Indonesia</option></select><i data-lucide="chevron-down"></i></label></div>
+</div></header>
+<main>
+<section class="hero"><div><div class="kicker"><i data-lucide="sparkles"></i> VITOLY STUDIO</div>
+<h1 data-i="headline"></h1><p data-i="tag"></p></div><img src="./hero.svg" alt=""></section>
+<section class="studio">
+<div class="inputs">
+<div class="panel"><h2><b>1</b><span data-i="video"></span></h2>
+<label id="vidDrop" class="drop" for="vid"><img src="./camera.svg" alt=""><strong data-i="pickV"></strong><span data-i="vHint"></span><em><i data-lucide="upload"></i><span data-i="browseV"></span></em></label>
+<input type="file" id="vid" accept="video/*">
+<div hidden id="clip" class="loaded"><video id="orig" playsinline controls preload="auto"></video><button data-reset="vid"><i data-lucide="x"></i></button></div>
+</div>
+<div class="panel"><h2><b>2</b><span data-i="photo"></span></h2>
+<label id="picDrop" class="drop pink" for="pic"><img src="./portrait.svg" alt=""><strong data-i="pickP"></strong><span data-i="pHint"></span><em><i data-lucide="image-plus"></i><span data-i="browseP"></span></em></label>
+<input type="file" id="pic" accept="image/jpeg,image/png,image/webp">
+<div hidden id="portrait" class="loaded"><img id="still" alt=""><button data-reset="pic"><i data-lucide="x"></i></button></div>
+</div>
+<div class="bridge"><i data-lucide="arrow-left-right"></i></div>
+</div>
+<section id="selection" hidden><div class="row"><h2 data-i="choose"></h2><button id="again"><i data-lucide="scan-face"></i><span data-i="again"></span></button></div><div id="faces"></div><small data-i="tip"></small></section>
+<div id="msg" role="status" hidden></div>
+<div id="progress" hidden><div class="row"><span id="state"></span><button id="cancel" data-i="cancel"></button></div><progress max="1" value="0"></progress><canvas hidden id="peek"></canvas></div>
+<button class="primary" id="go"><i data-lucide="wand-sparkles"></i><span data-i="go"></span></button>
+<div class="private"><i data-lucide="shield-check"></i><span data-i="private"></span></div>
+<div hidden id="result"><h2 data-i="ready"></h2><video id="final" playsinline controls></video><a class="primary" id="save" download="Vitoly-AI.mp4"><i data-lucide="download"></i><span data-i="save"></span></a></div>
+</section>
+<footer><span data-i="note"></span><a href="https://docs.facefusion.io/introduction/licenses" target="_blank" rel="noopener" data-i="licenses"></a></footer>
+</main>
+<dialog id="guide"><button id="close" aria-label="Close"><i data-lucide="x"></i></button><h2 data-i="help"></h2><p data-i="steps"></p><p data-i="models"></p><p data-i="limits"></p></dialog>
+<script type="module" src="./main.js"></script></body></html>
